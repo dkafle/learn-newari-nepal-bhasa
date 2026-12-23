@@ -1,5 +1,7 @@
 # Teach Yourself Newari (Nepal Bhasa)
 
+Simply download the PDF file and start lerning. The document is designed for phone sized devices.
+
 Turns phone photos of a scanned Newari (Nepal Bhasa) language book into a clean,
 searchable PDF with one book page per PDF page.
 
@@ -25,16 +27,16 @@ split/*.png   ──OCRmyPDF──▶  Teach-Yourself-Newari-Nepal-Bhasa.pdf
 
 ## Files
 
-| Path | What it is |
-|---|---|
-| `Newari-bhasa-Newari-language-book.pdf` | Original 44-page scan |
-| `images/` | Source page photos (`page01.jpg` … `page44.jpg`) |
-| `clean/` | Cleaned grayscale pages |
-| `Newari-clean.pdf` | Cleaned pages, still as spreads (44 pages) |
-| `split/` | Single pages after splitting (75 images) |
-| `Teach-Yourself-Newari-Nepal-Bhasa.pdf` | Final OCR'd PDF (75 pages) |
-| `clean_pages.py` | Step 1: background cleanup and PDF build |
-| `Teach-Yourself-Newari-Nepal-Bhasa.py` | Step 2: spread splitter |
+| Path                                    | What it is                                       |
+| --------------------------------------- | ------------------------------------------------ |
+| `Newari-bhasa-Newari-language-book.pdf` | Original 44-page scan                            |
+| `images/`                               | Source page photos (`page01.jpg` … `page44.jpg`) |
+| `clean/`                                | Cleaned grayscale pages                          |
+| `Newari-clean.pdf`                      | Cleaned pages, still as spreads (44 pages)       |
+| `split/`                                | Single pages after splitting (75 images)         |
+| `Teach-Yourself-Newari-Nepal-Bhasa.pdf` | Final OCR'd PDF (75 pages)                       |
+| `clean_pages.py`                        | Step 1: background cleanup and PDF build         |
+| `Teach-Yourself-Newari-Nepal-Bhasa.py`  | Step 2: spread splitter                          |
 
 ## Requirements
 
